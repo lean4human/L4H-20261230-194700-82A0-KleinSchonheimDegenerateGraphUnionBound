@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261230-194700-82A0-KleinSchonheimDegenerateGraphUnionBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "67b8234958085b61cb152d919e5c027b457ba82d869ed1e6d06a6faeba74659b",
+      "source": {
+        "revision": "c1fa43044128d59bdc959f621ad8c71dae03bd33",
+        "path": "README.md",
+        "sha256": "3f44528947958d0815d70fc2dfcdb79cbec2f042b45e794de0c1bba0bff07272",
+        "authors": [
+          "R. Klein",
+          "J. Schönheim"
+        ],
+        "locator": "Open Problem Garden 46533, discussion paragraph three, second conjecture",
+        "prior_credit": "R. Klein and J. Schönheim proposed this bound. The Garden entry by fhavet gives it after Tarsi’s question. The degeneracy predicate follows @ishaanzee’s Open Math Agents statement."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $s\\ge 1$, suppose each graph $G_i$ on a common vertex set is $m_i$-degenerate, with $m_i$ a nonnegative integer. Does their union always admit a proper vertex coloring with at most $\\sum_i m_i+\\left\\lfloor(1+\\sqrt{1+8\\sum_{i<j}m_i m_j})/2\\right\\rfloor$ colors?",
+          "title": "Klein and Schönheim’s coloring bound for unions of degenerate graphs",
+          "value": "This includes arbitrary lists of degeneracies. For one and two as the two entries the proposed bound is five."
+        },
+        "zh": {
+          "statement": "设 $s\\ge 1$，在同一顶点集上给定 $s$ 张图，第 $i$ 张图是 $m_i$ 退化图，$m_i$ 为非负整数。它们的并图是否总能用至多 $\\sum_i m_i+\\left\\lfloor(1+\\sqrt{1+8\\sum_{i<j}m_i m_j})/2\\right\\rfloor$ 种颜色作正常顶点着色？",
+          "title": "Klein 和 Schönheim 的多张退化图并图着色上界",
+          "value": "这涵盖任意有限的退化度列表。取两项一和二时，猜想给出五色上界。"
+        }
+      }
+    }
+  }
 }
