@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "With one layer the family has one member and no distinct-layer pairs.",
+      "clause": "family",
+      "conclusion": "The final coloring applies to the single union of that entire family.",
+      "definitions": "Fin indexes the layers and every layer is a graph on the same finite vertex type.",
+      "dependencies": "The common type lets adjacency of different layers be combined without identification choices.",
+      "hypotheses": "The ambient vertex set is finite and nonempty, as in the deletion convention.",
+      "nonvacuity": "A family of edgeless graphs of any positive layer count supplies eligible inputs.",
+      "quantifiers": "The number of layers is a positive natural and the family ranges over all indexed choices.",
+      "scope_and_credit": "This is the composed graph setting of the Garden and the 1995 conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero-bound layer is edgeless because any of its edges would give a two-vertex subset violating the test.",
+      "clause": "degree",
+      "conclusion": "Only families satisfying all the specified bounds fall under the palette assertion.",
+      "definitions": "Sparse order tests low degree in every induced nonempty subset of that layer.",
+      "dependencies": "Deletion of edges within a layer can only lower internal degree.",
+      "hypotheses": "Natural numbers express nonnegative bounds, including zero.",
+      "nonvacuity": "A forest and the complement path layer supply bounds one and two in the five-vertex example.",
+      "quantifiers": "Each layer index has its own natural degree bound and matching premise.",
+      "scope_and_credit": "Definition 1 of Klein and Schönheim explicitly permits nonnegative degeneracy.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "With one layer the sum is that single layer's prescribed bound.",
+      "clause": "total",
+      "conclusion": "The sum is added to the integer radical term.",
+      "definitions": "Finite sum of the nonnegative bounds gives the additive part of the palette.",
+      "dependencies": "The same inputs are used separately in the sum and in the cross term.",
+      "hypotheses": "Every input degeneracy is included even when its graph is edgeless.",
+      "nonvacuity": "With the bounds one and two the additive part is three.",
+      "quantifiers": "The sum includes the degree bound at each of the finitely many layer indices.",
+      "scope_and_credit": "This matches the first sum in equation 2 and the Garden formula.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At one layer the pair sum is zero.",
+      "clause": "pairs",
+      "conclusion": "The sum underneath the discriminant has precisely the source's unordered distinct-pair value.",
+      "definitions": "Each retained pair contributes the product of its two degree bounds.",
+      "dependencies": "Finite index order induces the same set of pairs as the indexed source expression.",
+      "hypotheses": "The order test excludes diagonal terms and the reversed occurrence of each pair.",
+      "nonvacuity": "For bounds one and two exactly one pair contributes the value two.",
+      "quantifiers": "The nested sums range over all pairs of layer indices and retain exactly increasing pairs.",
+      "scope_and_credit": "Increasing pairs in Lean implement the cross term of equation 2.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An empty pair sum gives square root one and extra palette term one.",
+      "clause": "floor",
+      "conclusion": "Truncating the square root before adding one and dividing by two gives the same final floor.",
+      "definitions": "Nat.sqrt is the floor of the real square root on the natural radicand.",
+      "dependencies": "The parity cases for the integer square root verify the nested rounding correspondence.",
+      "hypotheses": "The radicand is at least one because each product is nonnegative.",
+      "nonvacuity": "The bounds one and two give radicand seventeen, integer square root four and radical term two.",
+      "quantifiers": "The integer radical term is computed for each supplied family of degree bounds.",
+      "scope_and_credit": "The exact floor agrees with the formula attributed to Klein and Schönheim.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Repeated edges in several layers impose the same pairwise color constraint.",
+      "clause": "union",
+      "conclusion": "Any edge in any one layer must have separated color endpoints.",
+      "definitions": "The existential layer index defines adjacency of the union.",
+      "dependencies": "Dropping repeated occurrences makes the union edge partition without weakening the original graph.",
+      "hypotheses": "Every edge occurrence uses the single common vertex type.",
+      "nonvacuity": "The five-vertex decomposition exhibits a union tested by these exact adjacencies.",
+      "quantifiers": "All vertex pairs are checked against adjacency in some layer of the family.",
+      "scope_and_credit": "The Garden union and the paper partition convention give the same composed class.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If all bounds are zero the palette has one color and no edge needs separation.",
+      "clause": "colors",
+      "conclusion": "The map is a proper coloring using at most the source's palette count.",
+      "definitions": "Its codomain is the finite palette of the computed size.",
+      "dependencies": "The edge predicate and palette size together express the entire proposed conclusion.",
+      "hypotheses": "The color inequality is required along union edges.",
+      "nonvacuity": "The two-layer example with five vertices matches its five-color palette exactly.",
+      "quantifiers": "A single color map is existentially chosen, followed by universal endpoint checks.",
+      "scope_and_credit": "Conjecture 1 asks for this uniform palette bound and does not prescribe color classes.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "18471f9e1b157284e4428949bbb1dd4d05810bc25052fa52e7c0da76c78f5a0a",
+  "repository": "lean4human/L4H-20261230-194700-82A0-KleinSchonheimDegenerateGraphUnionBound",
+  "reviewer_operation": "site-review-IWXfU9IcGiPbxTXxztJR6QfpdjVYzY7QH94BX7q-KUs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The final conjecture's family, nonnegative degree bounds, additive sum and cross-term sum, precise integer floor, union of adjacencies and proper coloring are all represented. The single-layer and the opening two-layer instances check the palette boundaries.",
+  "source_digest": "3f44528947958d0815d70fc2dfcdb79cbec2f042b45e794de0c1bba0bff07272",
+  "target_id": "proposition"
+}
