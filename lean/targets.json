@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "67b8234958085b61cb152d919e5c027b457ba82d869ed1e6d06a6faeba74659b",
-      "source": {
-        "revision": "c1fa43044128d59bdc959f621ad8c71dae03bd33",
-        "path": "README.md",
-        "sha256": "3f44528947958d0815d70fc2dfcdb79cbec2f042b45e794de0c1bba0bff07272",
-        "authors": [
-          "R. Klein",
-          "J. Schönheim"
-        ],
-        "locator": "Open Problem Garden 46533, discussion paragraph three, second conjecture",
-        "prior_credit": "R. Klein and J. Schönheim proposed this bound. The Garden entry by fhavet gives it after Tarsi’s question. The degeneracy predicate follows @ishaanzee’s Open Math Agents statement."
-      },
       "reading": {
         "en": {
           "statement": "For $s\\ge 1$, suppose each graph $G_i$ on a common vertex set is $m_i$-degenerate, with $m_i$ a nonnegative integer. Does their union always admit a proper vertex coloring with at most $\\sum_i m_i+\\left\\lfloor(1+\\sqrt{1+8\\sum_{i<j}m_i m_j})/2\\right\\rfloor$ colors?",
@@ -36,7 +23,44 @@
           "title": "Klein 和 Schönheim 的多张退化图并图着色上界",
           "value": "这涵盖任意有限的退化度列表。取两项一和二时，猜想给出五色上界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "One component and zero bounds are allowed. With one component the palette has size one more than its bound.",
+        "correspondence": {
+          "conclusion": "The union has a coloring within the proposed bound.",
+          "correspondence": "The double sum counts each unordered pair once. Taking the integer square root before natural division by two preserves the floor because the omitted fractional part is below one. A shared edge can be assigned to a single component without increasing any degeneracy.",
+          "definitions": "Every nonempty vertex subset has a vertex with at most the stated number of neighbors in that subset. This is the elimination criterion on finite graphs.",
+          "hypotheses": "The number of graphs is positive and all degeneracy bounds are nonnegative.",
+          "reviewer": "site-review-IWXfU9IcGiPbxTXxztJR6QfpdjVYzY7QH94BX7q-KUs",
+          "scope": "Finite simple graphs. Edge sets may overlap in a union.",
+          "source_statement": "For $s\\ge 1$, suppose each graph $G_i$ on a common vertex set is $m_i$-degenerate, with $m_i$ a nonnegative integer. Does their union always admit a proper vertex coloring with at most $\\sum_i m_i+\\left\\lfloor(1+\\sqrt{1+8\\sum_{i<j}m_i m_j})/2\\right\\rfloor$ colors?"
+        },
+        "dependencies": "Mathlib simple graphs, vertex coloring and finite sets. Integer square root and finite sums.",
+        "domains": "Nonempty finite vertex sets.",
+        "evidence": {
+          "audit_sha256": "3f6c1b3c2fa195792d1db3d4d92b267f57199722778c53ed394c6be9f2e738fd",
+          "owner_pull_request": 1,
+          "proposal_sha256": "18471f9e1b157284e4428949bbb1dd4d05810bc25052fa52e7c0da76c78f5a0a"
+        },
+        "nonvacuity": "Edgeless graphs on a single vertex satisfy the degree requirements.",
+        "preparer": "site-publication-c1fa43044128d59bdc959f621ad8c71dae03bd33",
+        "reviewer": "site-review-IWXfU9IcGiPbxTXxztJR6QfpdjVYzY7QH94BX7q-KUs",
+        "source_sha256": "3f44528947958d0815d70fc2dfcdb79cbec2f042b45e794de0c1bba0bff07272",
+        "target_digest": "67b8234958085b61cb152d919e5c027b457ba82d869ed1e6d06a6faeba74659b"
+      },
+      "source": {
+        "authors": [
+          "R. Klein",
+          "J. Schönheim"
+        ],
+        "locator": "Open Problem Garden 46533, discussion paragraph three, second conjecture",
+        "path": "README.md",
+        "prior_credit": "R. Klein and J. Schönheim proposed this bound. The Garden entry by fhavet gives it after Tarsi’s question. The degeneracy predicate follows @ishaanzee’s Open Math Agents statement.",
+        "revision": "c1fa43044128d59bdc959f621ad8c71dae03bd33",
+        "sha256": "3f44528947958d0815d70fc2dfcdb79cbec2f042b45e794de0c1bba0bff07272"
+      },
+      "state": "ready",
+      "target_digest": "67b8234958085b61cb152d919e5c027b457ba82d869ed1e6d06a6faeba74659b"
     }
   }
 }
